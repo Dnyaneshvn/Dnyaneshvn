@@ -1,18 +1,15 @@
 ## Dnyanesh Nimbalkar
 
-AI engineer at Axonic Health. I build voice agents that run in production.
+I'm an AI engineer. These days I mostly build voice agents and multi-agent systems.
 
-Real-time voice pipelines, agent orchestration, live tool calling, and the evals that keep them honest.
+### What I'm working on
 
-Contributing to [Inkbox AI](https://inkbox.ai) (YC S26), the comms layer for AI agents - [#36](https://github.com/inkbox-ai/claude-code-plugin/pull/36), [#33](https://github.com/inkbox-ai/openclaw-plugin/pull/33)
+**[Reachable](https://reachable.dnyanflow.com)**: finds the best local shop for what you need, so you don't have to call around. Its voice agents phone nearby shops, ask about stock, negotiate the price and give you a ranked shortlist. If a shop doesn't have the item, they ask who does. Supports 20+ languages.
 
-<a href="https://twitter.com/dnyaneshstwt" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/dnyaneshnimbalkar" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
+### Open source
 
-<br/>
+Merged fixes in [Inkbox](https://inkbox.ai), email and phone for AI agents: [no more duplicate texts](https://github.com/inkbox-ai/claude-code-plugin/pull/36) and [showing which agent sent a message](https://github.com/inkbox-ai/openclaw-plugin/pull/33).
 
-![](https://visitcount.itsvg.in/api?id=dnyaneshvn&icon=2&color=12)
+If you're building something with voice or multi-agent systems, I'd like to hear about it. [Email me](mailto:dnyaneshvn01@gmail.com).
+
+[X](https://x.com/dnyaneshstwt) · [LinkedIn](https://www.linkedin.com/in/dnyaneshnimbalkar)
